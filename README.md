@@ -16,7 +16,12 @@ MODU_NLP
 │   ├── 추가실험                       # 따로 실행한 노트북(Kkma, fastText, v1)
 │   └── README.md
 ├── 02_Sentiment_Analysis
-│   ├── 02_Sentiment_Analysis.ipynb
+│   ├── 감성분석_프로젝트.ipynb        # 통합본(제출용)
+│   ├── 프로젝트_정리.md
+│   ├── report
+│   │   ├── 개인회고.md
+│   │   └── images
+│   ├── 추가실험                       # 따로 실행한 노트북(BiGRU, 배치별 패딩, KcELECTRA, 이중 하강)
 │   └── README.md
 ├── 03_Seminar_1
 │   ├── 03_Seminar_1.ipynb
