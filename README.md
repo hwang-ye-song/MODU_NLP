@@ -24,7 +24,10 @@ MODU_NLP
 │   ├── 추가실험                       # 따로 실행한 노트북(BiGRU, 배치별 패딩, KcELECTRA, 이중 하강)
 │   └── README.md
 ├── 03_Seminar_1
-│   ├── 03_Seminar_1.ipynb
+│   ├── portfolio                     # 퍼스널 브랜딩 페이지 + 카드뉴스 5장
+│   ├── 프로젝트_정리.md
+│   ├── report
+│   │   └── 개인회고.md
 │   └── README.md
 ├── 04_Project_1
 │   ├── 04_Project_1.ipynb
@@ -53,7 +56,7 @@ MODU_NLP
 |---|---|---|
 | 01_Text_Data | 텍스트 데이터 다루기 · 프로젝트: SentencePiece 사용하기 | DAY2 (10.29) |
 | 02_Sentiment_Analysis | 영화리뷰 텍스트 감성분석하기 | DAY3 (11.03) |
-| 03_Seminar_1 | 특강 1 | DAY4 (11.05) |
+| 03_Seminar_1 | 특강 1 · 퍼스널 브랜딩 페이지와 카드뉴스 | DAY4 (11.05) |
 | 04_Project_1 | Project 1 | DAY5\~7 (11.10 \~ 11.17) |
 | 05_News_Summarization | 뉴스 요약봇 만들기 | DAY8 (11.19) |
 | 06_SlowPaper | SlowPaper | DAY9 (11.24) |

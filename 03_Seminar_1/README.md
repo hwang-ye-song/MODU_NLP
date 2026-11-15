@@ -1,5 +1,10 @@
+> **특강 1: 퍼스널 브랜딩 페이지와 카드뉴스 만들기** (2026-11-05)
+> - 결과물: [퍼스널 브랜딩 페이지](portfolio/index.html) · [카드뉴스 5장](portfolio/cardnews/index.html)
+> - 요약: [프로젝트_정리.md](프로젝트_정리.md) · 회고: [report/개인회고.md](report/개인회고.md)
+> - 이번 학기 작업물(그림 터치 문진표, TwoPills)과 코딩학원 강사 경력(2025.06–2026.05)을 한 페이지에 정리
+
 # Peer Review Templete
-- 코더 : 코더의 이름을 작성하세요.
+- 코더 : 황예성
 - 리뷰어 : 리뷰어의 이름을 작성하세요.
 
 # PRT(Peer Review Template)
