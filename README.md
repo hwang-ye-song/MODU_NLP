@@ -43,7 +43,11 @@ MODU_NLP
 │   ├── 06_SlowPaper.ipynb
 │   └── README.md
 ├── 07_Transformer_Chatbot
-│   ├── 07_Transformer_Chatbot.ipynb
+│   ├── 챗봇_프로젝트.ipynb            # 통합본(제출용)
+│   ├── 프로젝트_정리.md
+│   ├── report
+│   │   ├── 개인회고.md
+│   │   └── images
 │   └── README.md
 ├── 08_Seminar_2
 │   ├── 08_Seminar_2.ipynb
@@ -64,7 +68,7 @@ MODU_NLP
 | 04_Project_1 | Project 1 | DAY5\~7 (11.10 \~ 11.17) |
 | 05_News_Summarization | 뉴스 요약봇 만들기 · 추상적(seq2seq + 어텐션) vs 추출적(summa) 요약 | DAY8 (11.19) |
 | 06_SlowPaper | SlowPaper | DAY9 (11.24) |
-| 07_Transformer_Chatbot | 트랜스포머로 만드는 대화형 챗봇 | DAY10 (11.26) |
+| 07_Transformer_Chatbot | 트랜스포머로 만드는 대화형 챗봇 · 한국어 챗봇(SentencePiece + 트랜스포머) | DAY10 (11.26) |
 | 08_Seminar_2 | 특강 2 | DAY11 (12.01) |
 | 09_Project_2 | Project 2 및 발표회 | DAY12\~15 (12.03 \~ 12.15) |
 
