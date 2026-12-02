@@ -33,7 +33,11 @@ MODU_NLP
 │   ├── 04_Project_1.ipynb
 │   └── README.md
 ├── 05_News_Summarization
-│   ├── 05_News_Summarization.ipynb
+│   ├── 뉴스요약_프로젝트.ipynb        # 통합본(제출용)
+│   ├── 프로젝트_정리.md
+│   ├── report
+│   │   ├── 개인회고.md
+│   │   └── images
 │   └── README.md
 ├── 06_SlowPaper
 │   ├── 06_SlowPaper.ipynb
@@ -58,7 +62,7 @@ MODU_NLP
 | 02_Sentiment_Analysis | 영화리뷰 텍스트 감성분석하기 | DAY3 (11.03) |
 | 03_Seminar_1 | 특강 1 · 퍼스널 브랜딩 페이지와 카드뉴스 | DAY4 (11.05) |
 | 04_Project_1 | Project 1 | DAY5\~7 (11.10 \~ 11.17) |
-| 05_News_Summarization | 뉴스 요약봇 만들기 | DAY8 (11.19) |
+| 05_News_Summarization | 뉴스 요약봇 만들기 · 추상적(seq2seq + 어텐션) vs 추출적(summa) 요약 | DAY8 (11.19) |
 | 06_SlowPaper | SlowPaper | DAY9 (11.24) |
 | 07_Transformer_Chatbot | 트랜스포머로 만드는 대화형 챗봇 | DAY10 (11.26) |
 | 08_Seminar_2 | 특강 2 | DAY11 (12.01) |
